@@ -1,0 +1,40 @@
+# Ignorer fichiers binaires et artefacts de build
+
+# Objets et bibliothèques
+*.o
+*.obj
+*.gch
+*.pch
+*.a
+*.lib
+*.la
+*.lo
+
+# Bibliothèques partagées
+*.so
+*.so.*
+*.dll
+*.dylib
+
+# Exécutables et sorties
+*.exe
+*.out
+*.app
+*.bin
+
+# Fichiers de debug Windows
+*.pdb
+*.idb
+*.ilk
+
+# Dossiers de build courants (Code::Blocks et similaires)
+bin/
+obj/
+Debug/
+output/
+
+# À n'importe quelle profondeur
+**/bin/
+**/obj/
+**/Debug/
+**/output/

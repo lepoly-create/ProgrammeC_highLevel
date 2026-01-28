@@ -1,0 +1,22 @@
+# depslib dependency file v1.0
+1768765912 source:c:\users\amega\onedrive\documents\programmationavancerenc\c_avancer\ecrirecaractère.c
+	<stdlib.h>
+
+1767818588 source:c:\users\amega\onedrive\documents\programmationavancerenc\c_avancer\ecrireligne.c
+	<stdlib.h>
+
+1768765980 source:c:\users\amega\onedrive\documents\programmationavancerenc\c_avancer\main.c
+	<stdlib.h>
+
+1767809440 source:c:\users\amega\onedrive\documents\programmationavancerenc\c_avancer\recuponscaractère.c
+	<stdio.h>
+	<stdlib.h>
+
+1767820183 source:c:\users\amega\onedrive\documents\programmationavancerenc\c_avancer\recuponsligne.c
+	<stdlib.h>
+
+1768766270 source:c:\users\amega\onedrive\documents\programmationavancerenc\c_avancer\flux_binaire.c
+	<stdio.h>
+	<stddef.h>
+	<stdlib.h>
+
